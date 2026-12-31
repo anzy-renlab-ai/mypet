@@ -204,6 +204,10 @@ See [CLAUDE.md](CLAUDE.md) for the architecture cheat-sheet and invariants
 that exist to keep mypet stable + cheap (zero-CPU-when-idle, hover-via-Task,
 single-in-flight feed, etc.).
 
+## Also from RENLAB
+
+- **[SCOUT](https://scout.renlab.ai/register?ref=V4UDJKE3&utm_source=partner&utm_medium=referral&utm_campaign=gops_crosslink_mypet)** — Stress-test your SaaS pricing page, landing copy, or PR diff against skeptical North American buyer panels (Web + Claude Code / Cursor MCP). Use code `V4UDJKE3` for **700 instant free credits** (+300 after Study #1 = 1,000 total) + free API key.
+
 ## License
 
 Dual-tracked:
